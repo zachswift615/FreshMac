@@ -11,4 +11,5 @@ FreshMac/FreshMac.app/Contents/MacOS/
 
 # Local tooling / session state
 .workshop/
-.claude/settings.local.json
+.claude/
+.mcp.json
